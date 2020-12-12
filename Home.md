@@ -1,2 +1,2 @@
 Welcome to the KnowledgeIBM wiki!
-![](Screenshot 2020-12-12 125436.png)
+![](https://github.com/jmerkle1/KnowledgeIBM/blob/master/Screenshot%202020-12-12%20125436.png)
